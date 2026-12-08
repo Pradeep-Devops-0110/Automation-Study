@@ -1,0 +1,8 @@
+Module	        Purpose	                        DevOps use
+os	        Operating system operations	Environment variables, directories
+sys	        Python runtime information	Command-line arguments
+datetime	Date and time			Log timestamps
+json		JSON processing	 		AWS API responses
+logging	        Application logging             Automation logs
+subprocess	Execute system commands	        Linux commands
+pathlib	        File and directory paths	File management
