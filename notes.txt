@@ -6,3 +6,23 @@ json		JSON processing	 		AWS API responses
 logging	        Application logging             Automation logs
 subprocess	Execute system commands	        Linux commands
 pathlib	        File and directory paths	File management
+
+
+Understanding file modes
+Mode	Meaning	        Usage
+r	    Read	        Read existing file
+w	    Write	        Create or overwrite file
+a	    Append	        Add content at the end
+x	    Create	        Create a new file; fails if it exists
+
+Why use with open()?
+It automatically closes the file, even if an error occurs. Prefer it over manually calling close().
+
+Important JSON functions
+Function	Purpose
+json.load()	Read JSON from a file
+json.loads()	Convert JSON string into Python data
+json.dump()	Write Python data to a JSON file
+json.dumps()	Convert Python data into a JSON string
+
+Interview point: load() works with a file object; loads() works with a string.

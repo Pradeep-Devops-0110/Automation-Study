@@ -1,0 +1,15 @@
+application:
+  name: cloudops-monitor
+  environment: production
+
+aws:
+  region: ap-south-1
+
+monitoring:
+  cpu_threshold: 80
+  memory_threshold: 75
+
+servers:
+  - web-01
+  - app-01
+  - db-01
