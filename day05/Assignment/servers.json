@@ -1,0 +1,8 @@
+{
+    "servers": [
+        {"name": "web-01", "cpu": 45},
+        {"name": "app-01", "cpu": 85},
+        {"name": "db-01", "cpu": 95},
+        {"name": "worker-01", "cpu": "unknown"}
+    ]
+}

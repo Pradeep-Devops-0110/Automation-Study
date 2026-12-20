@@ -26,3 +26,28 @@ json.dump()	Write Python data to a JSON file
 json.dumps()	Convert Python data into a JSON string
 
 Interview point: load() works with a file object; loads() works with a string.
+
+
+4. Understanding HTTP status codes
+When you call an API, the server returns an HTTP status code.
+Code	Meaning	Example
+200	OK	Request successful
+201	Created	Resource created
+204	No Content	Successful request with no response body
+400	Bad Request	Invalid request
+401	Unauthorized	Authentication required or invalid
+403	Forbidden	Permission denied
+404	Not Found	Resource not found
+429	Too Many Requests	API rate limit reached
+500	Internal Server Error	Server-side failure
+503	Service Unavailable	Service temporarily unavailable
+
+Remember these especially: 200, 201, 400, 401, 403, 404, 429 and 500.
+
+Remember:
+- json=payload = Send data as JSON.
+- data=payload = Send data using form-style encoding by default.
+
+- PUT = Replace the entire page.
+- PATCH = Change only one part of the page.
+- DELETE = Remove the page.

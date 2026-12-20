@@ -1,0 +1,6 @@
+2026-12-16 00:50:06,117 - INFO - Health monitoring started
+2026-12-16 00:50:06,118 - INFO - web-01 status: HEALTHY
+2026-12-16 00:50:06,118 - INFO - app-01 status: WARNING
+2026-12-16 00:50:06,118 - INFO - db-01 status: CRITICAL
+2026-12-16 00:50:06,118 - ERROR - worker-01 validation failed: invalid literal for int() with base 10: 'unknown'
+2026-12-16 00:50:06,118 - INFO - Health monitoring completed
