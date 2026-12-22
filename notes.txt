@@ -51,3 +51,22 @@ Remember:
 - PUT = Replace the entire page.
 - PATCH = Change only one part of the page.
 - DELETE = Remove the page.
+
+Important OOP concepts
+Concept	        Meaning
+Class	       Blueprint *
+Object	       Instance of a class *
+Attribute      Object data *
+Method	       Function inside a class *
+Constructor	   Initializes an object *
+Inheritance	   Reuses functionality from another class *
+Encapsulation  Organizes and controls access to object data
+Polymorphism   Different classes can implement the same method differently
+
+Important commands
+Command     	                    Purpose
+python3 -m venv .venv	        Create environment
+source .venv/bin/activate	        Activate
+deactivate	                    Exit environment
+which python	                Check active Python
+python -m pip list	            View installed packages
