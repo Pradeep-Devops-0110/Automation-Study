@@ -1,0 +1,44 @@
+Technology	    Example
+AI	            Intelligent decision-making system
+ML	            Predict server failure using historical data
+Deep Learning	Detect abnormal patterns in logs
+Generative AI	Generate an incident troubleshooting report
+
+CloudOps example:
+
+Suppose your production server CPU usage suddenly increases.
+- ML: Predicts that the server may become overloaded.
+- Deep Learning: Identifies complex patterns in historical metrics.
+- Generative AI: Explains the incident in natural language.
+- AI Agent: Collects monitoring data, checks runbooks and proposes remediation.
+
+LLM means Large Language Model.
+
+An LLM is an AI model trained on large amounts of text and other data to understand and generate language.
+
+Examples:
+- GPT
+- Llama
+- Gemini
+- Claude
+- Mistral
+An LLM can:
+- Answer questions.
+- Explain code.
+- Summarize documents.
+- Generate Python scripts.
+- Help troubleshoot errors.
+- Power conversational assistants.
+
+Why should you understand tokens?
+- LLM API usage and pricing.
+- Context window limits.
+- Prompt size.
+- Response length.
+- Memory management in AI applications.
+
+Component	Responsibility
+LLM	        Understands and generates language
+Chatbot	    Provides a conversational interface
+RAG	        Retrieves relevant external knowledge
+AI Agent	Uses an LLM to choose tools and perform tasks
