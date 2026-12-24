@@ -42,3 +42,31 @@ LLM	        Understands and generates language
 Chatbot	    Provides a conversational interface
 RAG	        Retrieves relevant external knowledge
 AI Agent	Uses an LLM to choose tools and perform tasks
+
+What is a Transformer?
+A Transformer is a neural network architecture introduced in the research paper Attention Is All You Need (2017).
+
+It is the architecture behind many modern LLMs.
+
+The important concept is Attention.
+What is attention?
+Attention helps a model understand which words in a sentence are important in relation to other words.
+
+Example:
+The server stopped responding because its memory utilization was high.
+
+The model needs to understand the relationship between:
+- Server
+- Stopped responding
+- Memory utilization
+- Cause
+Attention helps the model process these relationships instead of interpreting each word independently.
+Important Transformer concepts
+Concept	      Simple explanation
+Tokenization	Converts text into tokens
+Embedding	    Converts tokens into numerical representations
+Attention	    Helps identify relevant relationships
+Transformer	  Processes context and relationships
+Output layer	Helps predict the next token
+
+Don't worry about mathematical calculations today. Focus on understanding what each component does.
