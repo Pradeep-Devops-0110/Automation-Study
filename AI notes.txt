@@ -70,3 +70,14 @@ Transformer	  Processes context and relationships
 Output layer	Helps predict the next token
 
 Don't worry about mathematical calculations today. Focus on understanding what each component does.
+
+
+
+Troubleshooting                 guide
+Error	                    Possible solution
+Connection refused	        Start Ollama and verify API availability
+Model not found	            Run ollama pull llama3.2:1b
+Slow response	            Check RAM and CPU usage
+Python module not found	    Activate venv and install requests
+Out of memory	            Stop other workloads or use a smaller model
+WSL connection issue	    Check whether Ollama runs inside WSL or on Windows
