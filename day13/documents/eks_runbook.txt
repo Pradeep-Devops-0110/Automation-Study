@@ -1,0 +1,19 @@
+EKS Troubleshooting Runbook
+
+Issue: Pod CrashLoopBackOff
+
+1. Run kubectl get pods.
+2. Run kubectl describe pod.
+3. Check pod events.
+4. Run kubectl logs.
+5. Check container exit codes.
+6. Verify resource limits.
+7. Check application configuration.
+
+Issue: Pod Pending
+
+1. Check node availability.
+2. Review pod scheduling events.
+3. Check resource requests.
+4. Check node capacity.
+5. Review node taints and pod tolerations.

@@ -1,0 +1,10 @@
+Docker Troubleshooting Runbook
+
+Issue: Container repeatedly restarting
+
+1. Run docker ps -a.
+2. Check container logs.
+3. Run docker inspect.
+4. Verify application configuration.
+5. Check resource availability.
+6. Review container exit status.

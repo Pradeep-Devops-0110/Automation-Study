@@ -1,0 +1,18 @@
+EC2 Troubleshooting Runbook
+
+Issue: High CPU utilization
+
+1. Connect to the EC2 instance.
+2. Run the top command.
+3. Identify CPU-intensive processes.
+4. Review application logs.
+5. Check CloudWatch CPU metrics.
+6. Identify whether the issue is workload-related.
+
+Issue: High memory utilization
+
+1. Run the free -h command.
+2. Check memory-consuming processes.
+3. Review application logs.
+4. Check for memory leaks.
+5. Investigate application performance.
